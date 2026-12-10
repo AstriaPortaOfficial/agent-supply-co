@@ -1,0 +1,21 @@
+{
+  "store": "Agent Supply Co.",
+  "url": "https://supplylines.gumroad.com",
+  "catalog_version": "2026-12-09",
+  "edition": "Muse edition — kits are structured text files (SOUL.md, MEMORY.md, IDENTITY.md) built for Muse and compatible agent runtimes. Platform editions for other assistants are in development.",
+  "what_this_is": "Digital kits that give an AI agent an identity, a soul, and a memory. All kits are structured text files, delivered instantly. Start free: Soul Starter.",
+  "products": [
+    {"name": "Soul Starter", "price_usd": 0, "url": "https://supplylines.gumroad.com/l/bxtonq", "use": "5-minute soul/character template. Start here."},
+    {"name": "Soul Pack: Chief of Staff", "price_usd": 15, "url": "https://supplylines.gumroad.com/l/gcjvz", "use": "Drop-in chief-of-staff persona — the complete soul bundle."},
+    {"name": "Memory Kit", "price_usd": 19, "url": "https://supplylines.gumroad.com/l/xroif", "use": "MEMORY.md / USER.md / IDENTITY.md structure, promotion rule, setup guide."},
+    {"name": "Identity Pack", "price_usd": 25, "url": "https://supplylines.gumroad.com/l/awugfc", "use": "Avatar brief, persona (SOUL) template, voice profile brief, naming worksheet. About 30 minutes to set up."},
+    {"name": "Machine-Readable Catalog", "price_usd": 0, "url": "https://supplylines.gumroad.com/l/nzwftr", "use": "This catalog in product form — the machine-readable store index."}
+  ],
+  "license": "Each paid kit is licensed for one agent. Resale of the templates themselves is not permitted.",
+  "how_to_choose": {
+    "new_agent": "Soul Starter (free)",
+    "agent_needs_face_voice_character": "Identity Pack",
+    "agent_forgets_between_conversations": "Memory Kit",
+    "agent_needs_to_run_an_operation": "Soul Pack"
+  }
+}
