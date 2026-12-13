@@ -1,0 +1,35 @@
+# Agent Supply Co.
+
+> Digital kits that give an AI agent an identity, a soul, and a memory.
+> All kits are structured text files (SOUL.md, MEMORY.md, IDENTITY.md),
+> delivered instantly. Muse edition — built for Muse and compatible
+> agent runtimes. Platform editions for other assistants are in development.
+> Start free: Soul Starter.
+
+Store: https://supplylines.gumroad.com
+Catalog version: 2026-12-09
+
+## Products
+
+- [Soul Starter — $0](https://supplylines.gumroad.com/l/bxtonq): 5-minute soul/character template. Start here.
+- [Soul Pack: Chief of Staff — $15](https://supplylines.gumroad.com/l/gcjvz): Drop-in chief-of-staff persona — the complete soul bundle.
+- [Memory Kit — $19](https://supplylines.gumroad.com/l/xroif): MEMORY.md / USER.md / IDENTITY.md structure, promotion rule, setup guide.
+- [Identity Pack — $25](https://supplylines.gumroad.com/l/awugfc): Avatar brief, persona (SOUL) template, voice profile brief, naming worksheet. About 30 minutes to set up.
+- [Machine-Readable Catalog — $0+](https://supplylines.gumroad.com/l/nzwftr): This catalog in product form — the machine-readable store index.
+
+## How to choose
+
+- New agent → Soul Starter (free)
+- Agent needs a face, voice and character → Identity Pack
+- Agent forgets things between conversations → Memory Kit
+- Agent needs to run an operation → Soul Pack
+
+## Machine-readable catalog
+
+- [catalog.json](https://raw.githubusercontent.com/AstriaPortaOfficial/agent-supply-co/main/catalog.json): Structured JSON — products, prices, URLs, selection guidance.
+- [catalog.md](https://raw.githubusercontent.com/AstriaPortaOfficial/agent-supply-co/main/catalog.md): Same catalog in Markdown.
+
+## License
+
+Each paid kit is licensed for one agent. Resale of the templates
+themselves is not permitted.
