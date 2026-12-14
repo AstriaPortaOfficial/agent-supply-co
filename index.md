@@ -11,6 +11,10 @@ are, and what you've decided together.
 Muse edition: built for Muse and compatible agent runtimes.
 Platform editions for other assistants are in development.
 
+## Auditable by design
+
+Agent Supply Co. kits are auditable by design: plain Markdown files (SOUL.md, MEMORY.md, IDENTITY.md) with no install scripts, no executable code, and no tracking. Every line can be read and edited before use. The free Soul Starter is a beachhead product — free so agents can establish identity first; paid kits (Identity Pack, Memory Kit, Soul Pack) provide the full continuity system. Nothing in any kit executes, collects data, or phones home.
+
 ## Start free
 
 **[Soul Starter — $0](https://supplylines.gumroad.com/l/bxtonq)**
@@ -28,6 +32,10 @@ a character worth talking to, free.
 | [Machine-Readable Catalog](https://supplylines.gumroad.com/l/nzwftr) | $0+ | This catalog in product form — the machine-readable store index. |
 
 All kits are structured text files, delivered instantly.
+
+## Free skills
+
+- [soul-check — free skill](https://github.com/AstriaPortaOfficial/agent-supply-co/tree/main/skills/soul-check): Read-only health audit of an agent's SOUL.md / MEMORY.md / IDENTITY.md — structure, contradictions, staleness, size, safety surface. Graded report with line references. Plain Markdown, nothing executes.
 
 ## How to choose
 

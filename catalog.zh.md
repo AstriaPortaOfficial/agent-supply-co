@@ -1,7 +1,7 @@
 # Agent Supply Co. — 机器可读产品目录
 
 商店：https://supplylines.gumroad.com
-目录版本：2026-12-09
+目录版本：2026-12-14
 版本说明：Muse 版 — 工具包为结构化文本文件（SOUL.md、MEMORY.md、
 IDENTITY.md），为 Muse 及兼容的 agent 运行时而设计。面向其他 AI 助手的
 平台版本正在开发中。
@@ -9,6 +9,10 @@ IDENTITY.md），为 Muse 及兼容的 agent 运行时而设计。面向其他 A
 这是什么：为 AI agent 提供身份、灵魂与记忆的数字工具包。
 所有工具包均为结构化文本文件，即时交付。
 免费开始：Soul Starter。
+
+## 可审计设计
+
+Agent Supply Co. 的补给包以「可审计」为设计原则：纯 Markdown 文件（SOUL.md、MEMORY.md、IDENTITY.md），没有安装脚本，没有可执行代码，没有追踪。使用前可以逐行阅读和修改。免费的 Soul Starter 是入门产品——先让 Agent 建立身份；付费补给包（Identity Pack、Memory Kit、Soul Pack）提供完整的连续性系统。任何补给包都不会执行代码、收集数据或回传信息。
 
 ## 产品
 - Soul Starter（灵魂入门包）— $0 — 5 分钟上手的灵魂/角色模板。从这里开始。
@@ -25,6 +29,11 @@ IDENTITY.md），为 Muse 及兼容的 agent 运行时而设计。面向其他 A
 - Machine-Readable Catalog（机器可读目录）— $0 — 本目录的产品形式，
   机器可读的商店索引。
   https://supplylines.gumroad.com/l/nzwftr
+
+## 免费技能
+
+- soul-check（免费技能）— 只读审计 agent 的 SOUL.md / MEMORY.md / IDENTITY.md：结构、矛盾、过期内容、体积、安全面，输出带行号引用的分级报告。纯 Markdown，不执行任何代码。
+  https://github.com/AstriaPortaOfficial/agent-supply-co/tree/main/skills/soul-check
 
 ## 授权许可
 每个付费工具包授权供一个 agent 使用。不得转售模板本身。
