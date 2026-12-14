@@ -1,0 +1,5 @@
+name: memory_keeper
+title: Memory Keeper — end-of-session memory hygiene
+description: Reviews the session for decisions, corrections, and new standing facts, then proposes MEMORY.md edits as diffs for explicit confirmation. Use when the user says "update your memory", "remember this for next time", "clean up MEMORY.md", "save what we decided", or asks "what did we decide this week". Superseded entries are archived to a dated file, never deleted; a ~400-line size budget keeps memory lean. Never silently edits memory, never stores secrets or credentials.
+category: Work and knowledge
+include_in_prompt: true

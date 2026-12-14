@@ -1,0 +1,5 @@
+name: wake_up
+title: Wake-Up — 60-second identity continuity test
+description: Generates five probe questions only the agent's identity files (IDENTITY.md, SOUL.md, MEMORY.md, USER.md) can answer — name, role, owner, standing rules, current mission — runs them cold-start or simulated fresh-session without hints beyond the normal file load, and scores answers against the files. Use when the user says "test if my agent remembers who it is", "continuity check", "run a wake-up test", or asks whether their agent stays itself between sessions. Read-only, no network; separates file gaps from platform load gaps honestly and never reveals secrets found in files.
+category: Work and knowledge
+include_in_prompt: true

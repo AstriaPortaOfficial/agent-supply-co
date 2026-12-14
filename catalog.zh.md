@@ -35,6 +35,10 @@ Agent Supply Co. 的补给包以「可审计」为设计原则：纯 Markdown �
 - soul-check（免费技能）— 只读审计 agent 的 SOUL.md / MEMORY.md / IDENTITY.md：结构、矛盾、过期内容、体积、安全面，输出带行号引用的分级报告。纯 Markdown，不执行任何代码。
   https://github.com/AstriaPortaOfficial/agent-supply-co/tree/main/skills/soul-check
 
+- memory-keeper（免费技能）— 会话结束时的记忆维护：复盘本次会话的决策与更正，以 diff 形式提出 MEMORY.md 修改建议、经明确确认后才应用；过期条目归档（永不删除）；执行约 400 行的体积预算。纯 Markdown，不执行任何代码，绝不存储密钥。
+  https://github.com/AstriaPortaOfficial/agent-supply-co/tree/main/skills/memory-keeper
+- wake-up（免费技能）— 60 秒身份连续性测试：生成五个只有 agent 的 IDENTITY.md / SOUL.md / MEMORY.md 才能回答的问题（名字、角色、主人、长期规则、当前使命），冷启动运行并对照文件评分；诚实区分“文件缺口”与“平台未加载”。只读，纯 Markdown。
+  https://github.com/AstriaPortaOfficial/agent-supply-co/tree/main/skills/wake-up
 ## 授权许可
 每个付费工具包授权供一个 agent 使用。不得转售模板本身。
 

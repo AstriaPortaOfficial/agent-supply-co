@@ -24,6 +24,8 @@ Agent Supply Co. kits are auditable by design: plain Markdown files (SOUL.md, ME
 ## Free skills
 
 - [soul-check — free skill](https://github.com/AstriaPortaOfficial/agent-supply-co/tree/main/skills/soul-check): Read-only health audit of an agent's SOUL.md / MEMORY.md / IDENTITY.md — structure, contradictions, staleness, size, safety surface. Graded report with line references. Plain Markdown, nothing executes.
+- [memory-keeper — free skill](https://github.com/AstriaPortaOfficial/agent-supply-co/tree/main/skills/memory-keeper): End-of-session memory hygiene — reviews the session for decisions and corrections, proposes MEMORY.md edits as diffs for explicit confirmation, archives superseded entries (never deletes), enforces a ~400-line size budget. Plain Markdown, nothing executes, never stores secrets.
+- [wake-up — free skill](https://github.com/AstriaPortaOfficial/agent-supply-co/tree/main/skills/wake-up): 60-second identity continuity test — five probe questions only the agent's IDENTITY.md / SOUL.md / MEMORY.md can answer (name, role, owner, standing rules, current mission), run cold-start, scored against the files. Separates file gaps from platform load gaps honestly. Read-only plain Markdown.
 
 ## How to choose
 
