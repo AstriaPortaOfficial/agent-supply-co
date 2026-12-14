@@ -50,3 +50,7 @@ agent 需要统筹运营 -> Soul Pack。
 
 ## JSON
 同一目录的结构化 JSON 版本：本仓库中的 catalog.json。
+
+## 可安装技能插件（MIT）
+Claude Code：`/plugin marketplace add AstriaPortaOfficial/agent-supply-co` 然后 `/plugin install agent-supply-co@agent-supply-co`
+Codex/其他：`git clone https://github.com/AstriaPortaOfficial/agent-supply-co && cp -r agent-supply-co/agent-supply-co/skills/* ~/.agents/skills/`

@@ -43,3 +43,7 @@ Agent Supply Co. kits are auditable by design: plain Markdown files (SOUL.md, ME
 
 Each paid kit is licensed for one agent. Resale of the templates
 themselves is not permitted.
+
+## Installable skills plugin (MIT)
+Claude Code: /plugin marketplace add AstriaPortaOfficial/agent-supply-co then /plugin install agent-supply-co@agent-supply-co
+Codex/other: git clone https://github.com/AstriaPortaOfficial/agent-supply-co && cp -r agent-supply-co/agent-supply-co/skills/* ~/.agents/skills/

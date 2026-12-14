@@ -68,3 +68,7 @@ Identity, memory, and soul systems for AI agents.
 - X: [@agentsupplyco](https://x.com/agentsupplyco)
 
 Store: [supplylines.gumroad.com](https://supplylines.gumroad.com)
+
+## Installable skills plugin (MIT)
+Claude Code: `/plugin marketplace add AstriaPortaOfficial/agent-supply-co` then `/plugin install agent-supply-co@agent-supply-co`
+Codex/other: `git clone https://github.com/AstriaPortaOfficial/agent-supply-co && cp -r agent-supply-co/agent-supply-co/skills/* ~/.agents/skills/`

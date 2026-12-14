@@ -48,3 +48,7 @@ Agent needs to run an operation -> Soul Pack.
 
 ## JSON
 The same catalog as structured JSON: catalog.json in this repository.
+
+## Installable skills plugin (MIT)
+Claude Code: `/plugin marketplace add AstriaPortaOfficial/agent-supply-co` then `/plugin install agent-supply-co@agent-supply-co`
+Codex/other: `git clone https://github.com/AstriaPortaOfficial/agent-supply-co && cp -r agent-supply-co/agent-supply-co/skills/* ~/.agents/skills/`
