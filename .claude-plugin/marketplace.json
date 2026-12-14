@@ -1,0 +1,13 @@
+{
+  "name": "agent-supply-co",
+  "owner": {
+    "name": "Agent Supply Co."
+  },
+  "plugins": [
+    {
+      "name": "agent-supply-co",
+      "source": "./agent-supply-co",
+      "description": "soul-check + memory-keeper + wake-up: Markdown-only identity/memory skills. Auditable by design."
+    }
+  ]
+}

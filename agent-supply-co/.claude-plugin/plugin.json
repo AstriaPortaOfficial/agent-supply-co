@@ -1,0 +1,18 @@
+{
+  "name": "agent-supply-co",
+  "displayName": "Agent Supply Co. Skills",
+  "version": "1.0.0",
+  "description": "Three free Markdown-only skills for agent identity and memory files: soul-check (read-only audit), memory-keeper (diff-confirmed memory hygiene), wake-up (continuity test). No scripts, no network calls, nothing to install beyond text you can read first.",
+  "author": {
+    "name": "Agent Supply Co."
+  },
+  "homepage": "https://supplylines.gumroad.com",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "memory",
+    "identity",
+    "soul-md",
+    "audit"
+  ]
+}
