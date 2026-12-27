@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://astriaportaofficial.github.io/agent-supply-co/sitemap.xml
